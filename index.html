@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AMS-UI-QR-CODE-GIVER</title>
+
+    <!-- REQUIRED for mobile responsiveness -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>AMS-UI-QR-CODE-GIVER</h1>
+
+    <form id="qrForm">
+        <label>Full Name:</label><br>
+        <input type="text" id="full_name" placeholder="Enter Full Name" required><br>
+
+        <label>ID No (00-0000-000000):</label><br>
+        <input type="text"
+               id="id_no"
+               placeholder="00-0000-000000"
+               pattern="\d{2}-\d{4}-\d{6}"
+               required><br>
+
+        <label>Course:</label><br>
+        <input type="text" id="course" placeholder="Enter Course" required><br>
+
+        <button type="submit">Generate QR Code</button>
+    </form>
+
+    <div id="qr-result" class="qr-result">
+        <h2>Your QR Code:</h2>
+
+        <div class="qr-wrapper">
+            <div id="qrcode"></div>
+            <a id="downloadBtn" download="qr_code.png">
+                <button type="button">Download QR Code</button>
+            </a>
+        </div>
+    </div>
+</div>
+
+<footer class="site-footer">
+    <div>A.M.S.S-UI — Demo | QR-CODE Generator </div>
+    <div>© All Rights Reserved — A.U.G.M.A</div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
